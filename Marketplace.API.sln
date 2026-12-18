@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marketplace.API", "Marketplace.API.csproj", "{2C6028F1-5AD7-4310-8F2C-01CA5DBFB0CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marketplace.WPF", "..\Marketplace.WPF\Marketplace.WPF.csproj", "{924A2B22-C219-40F8-8707-F4081AD33566}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C6028F1-5AD7-4310-8F2C-01CA5DBFB0CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C6028F1-5AD7-4310-8F2C-01CA5DBFB0CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C6028F1-5AD7-4310-8F2C-01CA5DBFB0CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C6028F1-5AD7-4310-8F2C-01CA5DBFB0CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{924A2B22-C219-40F8-8707-F4081AD33566}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{924A2B22-C219-40F8-8707-F4081AD33566}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{924A2B22-C219-40F8-8707-F4081AD33566}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{924A2B22-C219-40F8-8707-F4081AD33566}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {753AB34F-8FE4-445B-9E7A-77159E624F72}
+	EndGlobalSection
+EndGlobal
